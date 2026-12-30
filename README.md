@@ -51,16 +51,16 @@ In progress.
 
 TypeScript · React · Vite · Tailwind · PostgreSQL (Supabase) · Vercel · Vitest · Playwright
 
-**Vantage** — AI agent that recommends real places
-*Personal project · Aug 2026 – present*
+**Vantage** — AI agent that recommends real places · [live](https://vantage-places.vercel.app)
+*Personal project · Aug 2026 – Dec 2026*
 
 One plain-language request becomes several chained searches over OpenStreetMap, Nominatim and
 Open-Meteo, each anchored to the last result. Six-tool agent loop on the Anthropic API, written
 without a framework. The model may only name places a tool actually returned, and the final tool
 requires an `unverified` field - so every answer states what it couldn't confirm. Sixteen routes
-built solo, including auth with bcryptjs and signed JWTs in httpOnly cookies. In progress.
+built solo, including auth with bcryptjs and signed JWTs in httpOnly cookies. A ten-prompt grounding check confirms every place it names came back from a search: 131 named, 0 invented.
 
-Next.js · TypeScript · Drizzle/PGlite · MapLibre GL
+Next.js · TypeScript · Drizzle ORM · Postgres (PGlite local, Neon hosted) · MapLibre GL
 
 **Dartlas** — spin-the-globe travel roulette · [live](https://dartlas.netlify.app)
 *Personal project · July 2026 · shipped*
