@@ -39,7 +39,7 @@ Python · Ollama · Kaggle (2×T4) · Hugging Face · Inspect AI
 
 ### Projects
 
-**Admitly** — mentorship marketplace for grad applicants · [live demo](https://getadmitly.vercel.app/)
+**Admitly** — mentorship marketplace for grad applicants · [live](https://getadmitly.vercel.app/)
 *Personal project · Dec 2026 – present*
 
 Connects graduate-school applicants with mentors - grad students, PhD researchers, counselors and
@@ -74,6 +74,16 @@ frameworks: vanilla JS throughout.
 HTML · CSS · JavaScript · Canvas 2D · Web Audio · Netlify
 
 ### Course projects
+
+**Video platform** — full-stack video upload and discovery app · [live](https://computer-science-projects-two.vercel.app/)
+*CSC 317 · Summer 2025 · solo*
+
+Accounts, uploads, likes, comments, profiles and search over a six-table normalized MySQL schema,
+built and deployed solo in under two months. Cut duplicate backend code 25% by consolidating
+repeated logic into shared Express middleware and reusable route handlers. Deployed on Vercel
+with GitHub-integrated CI/CD.
+
+Node.js · Express · MySQL · Vercel
 
 **Blood Donation Drive Database** — PostgreSQL schema with a Python ORM
 *CSC 675 Intro to Database Systems · Fall 2026 · solo*
@@ -110,15 +120,6 @@ pointer aliasing and double-free errors.
 
 C · Linux · VMware · Git
 
-**Video platform** — full-stack video upload and discovery app · [live](https://computer-science-projects-two.vercel.app/)
-*CSC 317 · Summer 2025 · solo*
-
-Accounts, uploads, likes, comments, profiles and search over a six-table normalized MySQL schema,
-built and deployed solo in under two months. Cut duplicate backend code 25% by consolidating
-repeated logic into shared Express middleware and reusable route handlers. Deployed on Vercel
-with GitHub-integrated CI/CD.
-
-Node.js · Express · MySQL · Vercel
 
 ### Teaching and service
 
